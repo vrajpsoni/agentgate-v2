@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "agentgate": {
+      "command": "${workspaceFolder}/.venv/bin/python",
+      "args": ["${workspaceFolder}/mcp_server.py", "--scenario", "AG-03"]
+    }
+  }
+}

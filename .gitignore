@@ -1,0 +1,31 @@
+# Environments and dependencies
+.venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Secrets: never commit an API key. Copy .env.example to .env instead.
+.env
+.env.*
+!.env.example
+
+# Runtime output
+audit.jsonl
+mcp_audit.jsonl
+replay.json
+
+# Only the reported benchmark run is published
+results/*.json
+!results/results-20261025-134723.json
+
+# Team working files (documents, slides, notes), kept locally
+team-files/
+*.docx
+*.pptx
+*.pdf
+~$*
+
+# Presentation files (photos, QR codes, video)
+presentation/
+report/
